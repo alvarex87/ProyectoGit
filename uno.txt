@@ -4,4 +4,8 @@ Primera linea
 Segunda linea
 RamaDos
 dos
+HEAD
 cambio local
+
+Escenario de error
+c7a9d89e4b16c2ae42e4cbf85adf79eb625d26da
